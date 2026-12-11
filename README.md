@@ -1,5 +1,5 @@
 # Python-learning
-Journey learning Python and solving problems in a 30-day challenge.
+Journey learning Python and solving problems in a challenge.
 
 ## 📂 Progress Tracker
 | Day | Topic | Project | Status |
